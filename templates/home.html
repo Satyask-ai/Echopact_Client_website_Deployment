@@ -1,0 +1,31 @@
+  {% extends 'base.html' %}  
+
+{% load static %} {% block content %}
+
+    <div class="hero-section">
+        <div class="hero-content">
+            <h1>Welcome to {{ company_name }}</h1>
+            <p>Empowering your business with next-gen tech solutions.</p>
+            <a href="{% url 'signup' %}" class="btn-cta">Get Started</a>
+        </div>
+    </div>
+
+    <div class="section-container">
+        <h2>Why Choose Us?</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <h3>Fast</h3>
+                <p>We deliver results in record time.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Secure</h3>
+                <p>Top-tier security for your data.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Scalable</h3>
+                <p>Grow your business without limits.</p>
+            </div>
+        </div>
+    </div>
+
+{% endblock %}

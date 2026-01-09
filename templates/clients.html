@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+
+{% block content %}
+    <div class="card">
+        <h1>Our Clients</h1>
+        <p>We are proud to have worked with the following clients:</p>
+        <ul class="client-list">
+            {% for client in clients %}
+                <li>{{ client }}</li>
+            {% endfor %}
+        </ul>       
+    </div>
+    {% endblock %}
